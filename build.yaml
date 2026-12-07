@@ -22,3 +22,7 @@
 include:
   - board: sparkfun_pro_micro_rp2040
     shield: budgie
+  - board: sparkfun_pro_micro_rp2040
+    shield: cygnus_left
+  - board: sparkfun_pro_micro_rp2040
+    shield: cygnus_right

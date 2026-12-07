@@ -15,5 +15,8 @@ manifest:
     - name: zmk-keyboard-budgie
       remote: antonlundstroem
       revision: main
+    - name: zmk-keyboard-cygnus
+      remote: antonlundstroem
+      revision: main
   self:
     path: config
